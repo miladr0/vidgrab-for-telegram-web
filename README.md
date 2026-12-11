@@ -9,7 +9,7 @@ Some chats and channels restrict saving, downloading or forwarding — VidGrab a
 
 ## Demo
 
-[![VidGrab demo](https://img.youtube.com/vi/SaKioyDJALk/hqdefault.jpg)](https://www.youtube.com/watch?v=SaKioyDJALk)
+[![VidGrab demo](https://img.youtube.com/vi/ehLRMUl02Do/hqdefault.jpg)](https://www.youtube.com/watch?v=ehLRMUl02Do)
 
 ## Install
 
