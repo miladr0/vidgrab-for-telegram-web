@@ -4,12 +4,21 @@
       <stop offset="0" stop-color="#40aaf5"/>
       <stop offset="1" stop-color="#1b69cd"/>
     </linearGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#34c778"/>
+      <stop offset="1" stop-color="#16a34a"/>
+    </linearGradient>
   </defs>
   <rect x="4" y="4" width="504" height="504" rx="112" fill="url(#bg)"/>
+  <!-- paper plane -->
+  <polygon points="58,196 408,76 322,372 248,272 150,330 172,238" fill="#ffffff"/>
+  <polygon points="248,272 408,76 322,372" fill="#d6eefc"/>
+  <!-- green download badge -->
+  <circle cx="372" cy="372" r="136" fill="#ffffff"/>
+  <circle cx="372" cy="372" r="118" fill="url(#badge)"/>
   <g fill="#ffffff">
-    <rect x="226" y="118" width="60" height="178"/>
-    <polygon points="150,282 362,282 256,402"/>
-    <rect x="150" y="408" width="212" height="30" rx="14"/>
+    <rect x="346" y="314" width="52" height="76"/>
+    <polygon points="310,374 434,374 372,448"/>
+    <rect x="314" y="434" width="116" height="24" rx="10"/>
   </g>
-  <polygon points="242,196 242,262 284,229" fill="#348ae0"/>
 </svg>

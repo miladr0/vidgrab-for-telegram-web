@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="icons/icon128.png" width="128" height="128" alt="VidGrab for Telegram Web icon">
+</p>
+
 # VidGrab for Telegram Web
 
 A lightweight Chrome/Edge extension that adds a **DOWNLOAD VIDEO** button under
@@ -7,6 +11,17 @@ file (original name, original quality) with live progress.
 
 No account, no server, no tracking: everything runs locally in your browser
 using Telegram Web's own session.
+
+## Demo
+
+Click the poster below to watch the 10-second demo
+([direct MP4](docs/vidgrab-demo.mp4)), recorded on the public
+[@durov Telegram channel](https://t.me/durov): the pink **DOWNLOAD VIDEO**
+button under a video turns purple with live progress
+(**Downloading… %**) while the file downloads and then green
+(**Downloaded**) when it finishes.
+
+[![Watch the VidGrab demo: button downloading progress](docs/demo-poster.png)](docs/vidgrab-demo.mp4)
 
 ## Features
 
@@ -86,6 +101,7 @@ Two details make it reliable where naive implementations fail:
 | `content.js` | Button injection + bubble detection (content script) |
 | `inject.js` | Page-context resolver/downloader |
 | `icons/` | Extension icons (PNG 16–128 + SVG source) |
+| `docs/` | Demo video (`vidgrab-demo.mp4`) and poster image |
 
 ## License
 
