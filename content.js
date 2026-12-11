@@ -28,17 +28,25 @@
         margin: 2px auto;
         padding: 6px 10px;
         border: 0;
-        border-radius: 5px;
-        background: rgb(215 19 129);
+        border-radius: 8px;
+        background: linear-gradient(135deg, #7c3aed 0%, #a855f7 48%, #ec4899 100%);
+        box-shadow: 0 4px 16px rgba(147, 51, 234, .35);
         color: #fff;
         font: 600 12px/1.2 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-        letter-spacing: .02em;
+        letter-spacing: .04em;
         cursor: pointer;
       }
-      .${BTN_CLASS}:hover { filter: brightness(1.07); }
-      .${BTN_CLASS}[data-state="downloading"] { background: #7a3db8; }
-      .${BTN_CLASS}[data-state="done"] { background: #2ea043; }
-      .${BTN_CLASS}[data-state="error"] { background: #c62828; }
+      .${BTN_CLASS}:hover { filter: brightness(1.08); }
+      .${BTN_CLASS}[data-state="downloading"] {
+        background-image:
+          repeating-linear-gradient(45deg, rgba(255,255,255,.16) 0 14px, rgba(255,255,255,0) 14px 28px),
+          linear-gradient(90deg, #5b21b6 0%, #7c3aed var(--vidgrab-p, 0%), #a855f7 var(--vidgrab-p, 0%), #ec4899 100%);
+        background-size: 56px 100%, 100% 100%;
+        animation: vidgrab-stripes .9s linear infinite;
+      }
+      @keyframes vidgrab-stripes { to { background-position: 56px 0, 0 0; } }
+      .${BTN_CLASS}[data-state="done"] { background: linear-gradient(135deg, #10b981, #059669); box-shadow: 0 4px 16px rgba(16,185,129,.35); }
+      .${BTN_CLASS}[data-state="error"] { background: linear-gradient(135deg, #ef4444, #dc2626); box-shadow: 0 4px 16px rgba(239,68,68,.35); }
     `;
     document.head.appendChild(style);
   }
@@ -203,8 +211,12 @@
     );
     if (!btn) return;
     if (d.status === 'resolving') {
+      btn.style.setProperty('--vidgrab-p', '0%');
       setBtnState(btn, 'downloading', 'Resolving...');
     } else if (d.status === 'downloading') {
+      if (typeof d.progress === 'number') {
+        btn.style.setProperty('--vidgrab-p', Math.max(0, Math.min(100, d.progress)) + '%');
+      }
       const p = typeof d.progress === 'number' ? ' ' + Math.floor(d.progress) + '%' : '';
       setBtnState(btn, 'downloading', 'Downloading...' + p);
     } else if (d.status === 'done') {

@@ -6,8 +6,8 @@
 //    so unloaded (thumbnail-only) videos download without being played first
 //  * original file name from the document / stream URL
 (() => {
-  if (window.__vidgrabInjectedVersion === '1.2.0') return;
-  window.__vidgrabInjectedVersion = '1.2.0';
+  if (window.__vidgrabInjectedVersion === '1.3.0') return;
+  window.__vidgrabInjectedVersion = '1.3.0';
 
   const DL_EVENT = 'vidgrab:download';
   const STATUS_EVENT = 'vidgrab:status';
@@ -443,5 +443,5 @@
     handleDownload(e.detail || {});
   });
 
-  console.log('[vidgrab] inject ready (v1.2.0)');
+  console.log('[vidgrab] inject ready (v1.3.0)');
 })();
