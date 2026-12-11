@@ -4,8 +4,7 @@
 
 # VidGrab for Telegram Web
 
-**Download Telegram videos even where Telegram disables the download button.**
-Some chats and channels restrict saving, downloading or forwarding — VidGrab adds its own button under those videos too, so you can save them locally.
+**Save videos from Telegram Web to your device in their original quality, with a single click.**
 
 ## Demo
 
@@ -20,8 +19,12 @@ Some chats and channels restrict saving, downloading or forwarding — VidGrab a
 
 ## Features
 
-- Button on every video — even thumbnail-only and restricted-content ones, no playback needed.
+- Button under every video, including thumbnail-only ones, with no playback needed.
 - Original filename and quality, with live download progress.
 - Telegram Web K supported (A via fallback). Runs only on `web.telegram.org`.
+
+## Privacy
+
+No data collected, no servers. See [PRIVACY.md](PRIVACY.md).
 
 MIT License — see [LICENSE](LICENSE). Only download content you have the right to save.
