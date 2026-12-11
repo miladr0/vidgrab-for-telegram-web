@@ -8,7 +8,7 @@ Adds a **DOWNLOAD VIDEO** button under every video in Telegram Web and saves the
 
 ## Demo
 
-![VidGrab demo](https://github.com/user-attachments/assets/14e74556-5e14-4870-b4e7-aaf73a7e555a)
+<video src="https://github.com/user-attachments/assets/14e74556-5e14-4870-b4e7-aaf73a7e555a" controls width="640"></video>
 
 ## Install
 
